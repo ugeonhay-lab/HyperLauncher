@@ -1,2 +1,5 @@
 # HyperLauncher
-ai로 제작한 rust 기반 스마트폰 자바 마인크래프트 실행 런처입니다.
+Hyper Launcher is an unofficial Android ARM64 launcher under development for users who own Minecraft: Java Edition. It uses Java for Android integration and the JVM launch path, with a Rust core for device-based performance recommendations.
+The project has implemented Microsoft browser authentication with Authorization Code Flow and PKCE, along with Xbox Live, XSTS, Minecraft Services, game entitlement, and Java profile verification. Authentication takes place through Microsoft's official sign-in page; the launcher does not collect account passwords. Authentication tokens are held in application memory and excluded from exported diagnostic logs.
+Java 25 startup, graphics compatibility, and basic touch input have passed standalone diagnostic tests on a Galaxy S21 Ultra. These tests do not establish actual Minecraft compatibility or gameplay performance. Live account authentication, full game startup, and multiplayer connectivity remain unverified.
+Minecraft game files are not bundled with the project. The launcher is designed to download official files after successful ownership verification and explicit user confirmation. I am requesting Minecraft Services API access approval to validate the authentication flow and continue legitimate compatibility testing.
